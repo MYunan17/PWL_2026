@@ -40,6 +40,9 @@ Route::resource('photos', PhotoController::class)->only([
 ]);
 
 Route::resource('photos', PhotoController::class)->except([
-     'store', 'update', 'destroy'
+    'create', 'store', 'update', 'destroy'
 ]);
+
+Route::get('/greeting', [WelcomeController::class, 'greeting']);
+
 
